@@ -10,8 +10,8 @@
 - 모든 브랜치의 이름에는 알파벳 소문자만 사용한다. 단, work 브랜치의 경우 이슈 번호를 표기할 때만 숫자를 사용한다.
 
 - work 브랜치에는 작업하는 타입과 이슈 번호, 작업 내용을 사용한다.
-  - work 브랜치 이름 형식: `작업타입/task대분류/이슈번호-작업내용`
-  - 예시: `feat/mainview/13-login`, `fix/secondview/27-navigationlink`, `resource/data/16-json` 브랜치 등등..
+  - work 브랜치 이름 형식: `작업타입/이슈번호-작업내용`
+  - 예시: `feat/13-login`, `fix/27-navigationlink`, `resource/16-json` 브랜치 등등..
 
 - work 브랜치의 작업 내용은 너무 길게 설명하여 작성하지 않는다.
 
