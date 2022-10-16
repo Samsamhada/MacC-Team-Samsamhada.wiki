@@ -1,5 +1,6 @@
 - 브랜치는 크게 `main`, `develop`, `work` 3 종류로 나뉜다.
-  - 해당 부분에 대한 개선이 필요. `main`, `develop`, `work`의 3 종류로 나눈 후, 반드시 rebase하고 merge하는 방향으로 하는 것이 어떨지?
+
+- 브랜치를 merge할 때는 반드시 rebase 이후에 merge하도록 한다.
 
 - `main` 브랜치에는 개발의 최소 단위가 끝난 후에만 merge한다.
 
