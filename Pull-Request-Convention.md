@@ -10,10 +10,10 @@
 
 - PR을 요청한 후에는 merge를 기다리지 않고 다른 브랜치를 추가하여 계속 작업한다.
 
-- 최소 2명 이상의 Approve를 받은 후에 merge한다.
+- 모두의 Approve를 받은 후에 merge한다.
 
 - merge는 PR의 Assignee가 한다.
-  - 단, `!HOTFIX`의 경우 2명의 Approve를 충족한 후에 1시간 이상 merge되지 않았을 경우 Assignee가 아닌 다른 사람이 merge할 수 있다.
+  - 단, `!HOTFIX`의 경우 모두의 Approve를 충족한 후에 1시간 이상 merge되지 않았을 경우 Assignee가 아닌 다른 사람이 merge할 수 있다.
 
 - 서로 승인하지 않은 상황에서 함부러 merge하지 않는다.
 
