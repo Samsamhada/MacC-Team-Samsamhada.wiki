@@ -1,1 +1,0 @@
-copyrightⓒ 2022 All rights reserved by [taek0622](https://github.com/taek0622)
