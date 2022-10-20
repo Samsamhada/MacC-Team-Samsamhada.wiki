@@ -1,1 +1,1 @@
-copyrightⓒ 2022 All rights reserved by 삼삼하다
+copyrightⓒ 2022 All rights reserved by [삼삼하다](https://github.com/Samsamhada)
