@@ -11,17 +11,17 @@
 - Commit은 Task를 최대한 잘게 쪼개서 올리도록 한다.
 
 # Commit Message
-Commit Type | 설명 | 사용 예시 | 깃모지이름
--- | -- | -- | --
-Feat✨ | 새로운 기능 추가 |   | sparkles
-Fix🐞 | 버그 수정 |   | beetle
-Docs📚 | 문서 수정 |   | books
-Style🎨 | 코드의 의미에 영향을 주지 않는 변경 사항 | 포매팅, 세미콜론 빠졌을 때, 공백 등 | art
-Comment💡 | 필요한 주석 추가 및 변경 |   | bulb
-Design📱 | 사용자 UI 디자인 변경 |   | iphone
-Resource👚 | 리소스 추가 및 변경 등 코드를 사용하지 않는 리소스에 대한 모든 것 | Asset 추가 등 | womans_clothes
-Refactor♻️ | 코드 리팩토링 |   | recycle
-Rename📝 | 파일 혹은 폴더명을 수정하거나 옮기는 작업만 하는 경우 |   | pencil
-Remove🔥 | 파일을 삭제하는 작업만 수행한 경우 |   | fire
-Chore🔧 | src 또는 테스트 파일을 수정하지 않는 기타 변경사항 |   | wrench
-!HOTFIX🚑 | 급하게 치명적인 버그를 고쳐야 하는 경우 |   | ambulance
+|Commit Type|설명|사용 예시|깃모지이름|
+|:-:|:-:|-|:-:|
+|Feat✨| 새로운 기능 추가 |   |sparkles|
+|Fix🐞| 버그 수정 |   |beetle|
+|Docs📚| 문서 수정 |   |books|
+|Style🎨| 코드의 의미에 영향을 주지 않는 변경 사항 | 포매팅, 세미콜론 빠졌을 때, 공백 등 |art|
+|Comment💡| 필요한 주석 추가 및 변경 |   |bulb|
+|Design📱| 사용자 UI 디자인 변경 |   |iphone|
+|Resource👚| 리소스 추가 및 변경 등 코드를 사용하지 않는 리소스에 대한 모든 것 | Asset 추가 등 |womans_clothes|
+|Refactor♻️| 코드 리팩토링 |   |recycle|
+|Rename📝| 파일 혹은 폴더명을 수정하거나 옮기는 작업만 하는 경우 |   |pencil|
+|Remove🔥| 파일을 삭제하는 작업만 수행한 경우 |   |fire|
+|Chore🔧| src 또는 테스트 파일을 수정하지 않는 기타 변경사항 |   |wrench|
+|!HOTFIX🚑| 급하게 치명적인 버그를 고쳐야 하는 경우 |   |ambulance|
