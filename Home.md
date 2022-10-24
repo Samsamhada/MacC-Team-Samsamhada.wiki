@@ -1,7 +1,7 @@
 |No.|제목|설명|최종 수정|
 |-|-|-|-|
 |0|[Task Plan](filePath)|Task에 관한 계획을 적어둔 파일입니다.|상시|
-|1|[.gitmessage 사용법](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-Samsamhada/wiki/.gitmessage-%EC%82%AC%EC%9A%A9%EB%B2%95)|`.gitmessage`를 사용하는 방법입니다.|2022.10.24 (월) 12:02|
+|1|[.gitmessage 사용법](.gitmessage-%EC%82%AC%EC%9A%A9%EB%B2%95)|`.gitmessage`를 사용하는 방법입니다.|2022.10.24 (월) 12:02|
 |2|[Swift Code Convention](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-Samsamhada/wiki/Swift-Code-Convention)|Swift 코드에 관한 컨벤션입니다.|2022.08.26 (금)|
 |3|[Scrum & Retrospective Convention](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-Samsamhada/wiki/Scrum-&-Retrospective-Convention)|데일리 스크럼과 스프린트 회고에 관한 컨벤션입니다.|2022.09.19 (월) 19:57|
 |4|[Sprint Convention](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-Samsamhada/wiki/Sprint-Convention)|스프린트에 관한 컨벤션입니다.|2022.10.24 (월) 12:16|
