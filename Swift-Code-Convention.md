@@ -98,10 +98,10 @@ import URLNavigator
 
 # 네이밍
 
-## 클래스
+## 클래스 및 구조체
 
-- 클래스 이름에는 `PascalCase(UpperCamelCase)`를 사용한다.
-- 클래스 이름에는 접두사(prefix)를 붙이지 않는다.
+- 클래스 및 구조체의 이름에는 `PascalCase(UpperCamelCase)`를 사용한다.
+- 클래스 및 구조체의 이름에는 접두사(prefix)를 붙이지 않는다.
 
 ## 함수
 
