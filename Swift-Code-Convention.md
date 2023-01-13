@@ -169,14 +169,7 @@ enum Color {
 
 ## 약어
 
-- 약어로 시작하는 경우 소문자로 표기하고, 그 외의 경우에는 항상 대문자로 표기한다.
-- 약어는 잘 알려진(well-known) 약어만 사용한다.
-  - `arr`: Array
-  - `dict`: Dictionary
-  - `btn`: Button
-  - `navi`: Navigation
-    - ex) `naviBar`: NavigationBar
-  - `vc`: ViewController
+- 약어는 사용하지 않는다.
 
 ✅ Preferred
 
@@ -445,4 +438,6 @@ final class MyViewController: UIViewController, UITableViewDataSource, UITableVi
     // ...
 }
 ```
+
+- 하나의 함수는 한 가지 기능만 수행하도록 한다.
 
